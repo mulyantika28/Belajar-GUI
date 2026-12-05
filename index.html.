@@ -1,24 +1,20 @@
 import javax.swing.*;
+import java.awt.*;
 
 public class Main {
     public static void main(String[] args) {
-
-        // membuat windows
         JFrame frame = new JFrame("Belajar GUI");
-
-        // Mengatur ukuran (500 x 600)
         frame.setSize(500, 600);
-
-        // Menentukan program ketika windows ditutup
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        frame.setLocationRelativeTo(null); // membuat jendela otomatis muncul di tengah
+        frame.setLocationRelativeTo(null);
 
-        frame.setLayout(null);
+        // Pakai panel biar tombolnya pasti muncul di tengah
+        JPanel panel = new JPanel();
         JButton tombol = new JButton("klik saya");
-        tombol.setBounds(15, 59, 100, 30);
-        frame.add(tombol);
+        tombol.setPreferredSize(new Dimension(150, 40));
+        panel.add(tombol);
 
-        // menampilkan windows
+        frame.add(panel);
         frame.setVisible(true);
     }
 }
