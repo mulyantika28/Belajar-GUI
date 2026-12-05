@@ -10,5 +10,11 @@ Public class main {
    frame.setDefaultcloseOperation(JFrame.EXIT_ON_CLOSE):
    frame.setLocationlativeTo(null);//membuat jendela otomatis muncul tepat ditengah layar monitor
 
+   frame.setLayout(null);
+   JButton tombol = New JButton(*klik saya*);
+   tombol.setBounds(15,59,100,30);
+   frame.add(tombol);
+
+
    //menampilkan windows
    frame.setVisible(true);
