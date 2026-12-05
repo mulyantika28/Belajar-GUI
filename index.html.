@@ -1,22 +1,24 @@
-Public class main {
-   public static void main (sting[] agrs){
+import javax.swing.*;
 
+public class Main {
+    public static void main(String[] args) {
 
-   //membuat windows
-   JFrame frame=New JFrame (*Belajar GUI*):
-   //Mengatur ukuran (600×600)
-   frame.setsize(500,600);
-   //Menentikan program ketika windows ditutup
-   frame.setDefaultcloseOperation(JFrame.EXIT_ON_CLOSE):
-   frame.setLocationlativeTo(null);//membuat jendela otomatis muncul tepat ditengah layar monitor
+        // membuat windows
+        JFrame frame = new JFrame("Belajar GUI");
 
-   frame.setLayout(null);
-   JButton tombol = New JButton(*klik saya*);
-   button.setBounds(0,0, 100, 30);
-   frame.add(button);
+        // Mengatur ukuran (500 x 600)
+        frame.setSize(500, 600);
 
-   frame.setVisible(true);
+        // Menentukan program ketika windows ditutup
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setLocationRelativeTo(null); // membuat jendela otomatis muncul di tengah
 
+        frame.setLayout(null);
+        JButton tombol = new JButton("klik saya");
+        tombol.setBounds(15, 59, 100, 30);
+        frame.add(tombol);
 
-   //menampilkan windows
-   frame.setVisible(true);
+        // menampilkan windows
+        frame.setVisible(true);
+    }
+}
