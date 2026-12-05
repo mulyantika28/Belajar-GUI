@@ -8,13 +8,20 @@ public class Main {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setLocationRelativeTo(null);
 
-        // Pakai panel biar tombolnya pasti muncul di tengah
-        JPanel panel = new JPanel();
-        JButton tombol = new JButton("klik saya");
-        tombol.setPreferredSize(new Dimension(150, 40));
-        panel.add(tombol);
+        // HAPUS setLayout(null) - ini biang masalahnya
+        // Pake FlowLayout biar tombol auto di tengah atas
+        frame.setLayout(new FlowLayout());
 
-        frame.add(panel);
+        JButton tombol = new JButton("KLIK SAYA");
+        tombol.setPreferredSize(new Dimension(200, 50));
+        tombol.setBackground(Color.RED);
+        tombol.setForeground(Color.WHITE);
+
+        frame.add(tombol);
+
+        // Ini HARUS paling terakhir
         frame.setVisible(true);
+
+        System.out.println("Tombol udah ditambahin!");
     }
 }
