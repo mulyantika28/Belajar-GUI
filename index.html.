@@ -12,8 +12,10 @@ Public class main {
 
    frame.setLayout(null);
    JButton tombol = New JButton(*klik saya*);
-   tombol.setBounds(x 15,y 59,100,30);
-   frame.add(tombol);
+   button.setBounds(0,0, 100, 30);
+   frame.add(button);
+
+   frame.setVisible(true);
 
 
    //menampilkan windows
