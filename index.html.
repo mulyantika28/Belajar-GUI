@@ -1,0 +1,14 @@
+Public class main {
+   public static void main (sting[] agrs){
+
+
+   //membuat windows
+   JFrame frame=New JFrame (*Belajar GUI*):
+   //Mengatur ukuran (600×600)
+   frame.setsize(500,600);
+   //Menentikan program ketika windows ditutup
+   frame.setDefaultcloseOperation(JFrame.EXIT_ON_CLOSE):
+   frame.setLocationlativeTo(null);//membuat jendela otomatis muncul tepat ditengah layar monitor
+
+   //menampilkan windows
+   frame.setVisible(true);
