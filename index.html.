@@ -1,27 +1,33 @@
 import javax.swing.*;
-import java.awt.*;
 
 public class Main {
     public static void main(String[] args) {
+
+        // Membuat window
         JFrame frame = new JFrame("Belajar GUI");
+
+        // Mengatur ukuran window
         frame.setSize(500, 600);
+
+        // Mengatur tindakan ketika window ditutup
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+
+        // Menampilkan window di tengah layar
         frame.setLocationRelativeTo(null);
 
-        // HAPUS setLayout(null) - ini biang masalahnya
-        // Pake FlowLayout biar tombol auto di tengah atas
-        frame.setLayout(new FlowLayout());
+        // Mengatur layout
+        frame.setLayout(null);
 
-        JButton tombol = new JButton("KLIK SAYA");
-        tombol.setPreferredSize(new Dimension(200, 50));
-        tombol.setBackground(Color.RED);
-        tombol.setForeground(Color.WHITE);
+        // Membuat tombol
+        JButton tombol = new JButton("Klik Saya");
 
+        // Mengatur posisi dan ukuran tombol
+        tombol.setBounds(15, 59, 100, 30);
+
+        // Menambahkan tombol ke window
         frame.add(tombol);
 
-        // Ini HARUS paling terakhir
+        // Menampilkan window
         frame.setVisible(true);
-
-        System.out.println("Tombol udah ditambahin!");
     }
 }
